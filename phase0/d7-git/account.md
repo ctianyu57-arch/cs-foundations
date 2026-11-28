@@ -1,3 +1,3 @@
 base_currency: SGD
-review_rule: dual_check
+review_rule: sgd_owner
 audit_trail: required
