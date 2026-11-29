@@ -1,3 +1,4 @@
+
 base_currency: SGD
-review_rule: sgd_owner
+review_rule: owner_plus_risk
 audit_trail: required
