@@ -1,0 +1,12 @@
+*   13a4232 (HEAD -> main) day7: resolve account review conflict
+|\  
+| * ec702a3 (review-risk) day7: assign review to risk team
+* | 4fb48f0 (review-sgd) day7: assign review to account owner
+|/  
+* 56e5d43 (feature-audit) day7: require audit trail
+* 6caa3b6 day7: require dual review
+* c11f325 day7: add account snapshot baseline
+* e633374 (origin/main, origin/HEAD) day6: complete environment notes
+* 692d226 day6: shell environment and persistent aliases
+* 2406477 day4: vim and data pipelines
+* 2f21480 day3: finish readme

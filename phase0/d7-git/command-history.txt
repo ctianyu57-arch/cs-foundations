@@ -1,0 +1,120 @@
+  134  git commit -m "day3: finish readme"
+  135  git push
+  136  mkdir -p phase0/d4-data-wrangling
+  137  cd phase0/d4-data-wrangling
+  138  vim vim-practice.txt
+  139  cat vim-practice.txt
+  140  vim vim-practice.txt
+  141  cat vim-practice.txt
+  142  touch transactions.csv
+  143  code transactions.csv
+  144  cat transactions.csv
+  145  cut -d',' -f3 transactions.csv
+  146  cd phase0/d4-data-wrangling
+  147  cut -d',' -f3 transactions.csv
+  148  cut -d',' -f3 transactions.csv | tail -n +2cut -d',' -f3 transactions.csv | tail -n +2
+  149  cut -d',' -f3 transactions.csv | tail -n +2
+  150  cut -d',' -f3 transactions.csv | tail -n +2 | sort
+  151  cut -d',' -f3 transactions.csv | tail -n +2 | sort | uniq -c
+  152  cut -d',' -f3 transactions.csv | tail -n +2 | sort -u | wc -l
+  153  cut -d',' -f2 transactions.csv | tail -n +2 | sort -nr | head -3
+  154  grep 'USD' transactions.csv | cut -d',' -f2
+  155  mv transactions.csv commands.md
+  156  code transactions.csv
+  157  mv transactions.csv commands.md
+  158  code transactions.csv
+  159  history > command-history.txt
+  160  ls -l
+  161  git add .
+  162  git commit -m "day4: vim and data pipelines"
+  163  git push
+  164  tmux ls
+  165  TMUX ATTACH -T D6LAB
+  166  tmux attach -t d6lab
+  167  tmux ls
+  168  ymux attach -t d6lab
+  169  exit
+  170  sleep 600
+  171  tmux ls
+  172  tmux kill-session -t d6lab
+  173  tmux ls
+  174  mkdir -p phase0/d6-command-line-envirinment
+  175  cd phase0/d6-command-line-environment
+  176  ls phase0
+  177  mv phase0/d6-command-line-envirinment phase0/d6-command-line-environment
+  178  cd phase0/d6-command-line-environment
+  179  code aliases.sh
+  180  bash -n aliases.sh
+  181  cp ~/.bashrc ~/.bashrc.before-d6
+  182  code ~/.bashrc
+  183  history -a
+  184  exec bash
+  185  tmux attach -t d6lab
+  186  tmux kill-session -t d6lab
+  187  ## main...origin/main
+  188  ?? phase0/d6-command-line-environment/
+  189  cd ~/cs-foundations/phase0/d6-command-line-environment
+  190  history -a
+  191  tmux -V
+  192  sleep 300
+  193  jobs-l
+  194  JOBS
+  195  jobs
+  196  bg
+  197  jobs
+  198  tmux new -s d6lab
+  199  alias ll
+  200  alias cscf
+  201  alias gs
+  202  cd ~
+  203  cscf
+  204  pwd
+  205  gs
+  206  /home/administrator/cs-foundations
+  207  pwd
+  208  gs
+  209  source "$HOME/cs-foundations/phase0/d6-command-line-environment/aliases.sh"
+  210  gs
+  211  cd ~/cs-foundations/phase0/d6-command-line-environment
+  212  code README.md
+  213  tmux new -s d6lab
+  214  history > command-history.txt
+  215  ls
+  216  git add aliases.sh README.md command-history.txt
+  217  git diff --cached --stat
+  218  git commit -m"day6: shell environment and persistent aliases"
+  219  git push
+  220  git status --short --branch
+  221  git switch -c review-risk
+  222  git diff -- account.md
+  223  git status --short
+  224  git diff -- phase0/d7-git/account.md
+  225  git add phase0/d7-git/account.md
+  226  git status --short
+  227  git diff --cached -- phase0/d7-git/account.md
+  228  git commit -m "day7: assign review to risk team"
+  229  ec702a3 day7: assign review to risk team
+  230  git switch main
+  231  cat phase0/d7-git/account.md
+  232  git merge review-sgd
+  233  review-sgd → main
+  234  cat phase0/d7-git/account.md
+  235  git merge review-risk
+  236  cat phase0/d7-git/account.md
+  237  git add phase0/d7-git/account.md
+  238  git status
+  239  git commit -m "day7: resolve account review conflict"
+  240  git log --all --graph --decorate --oneline --max-count=10
+  241  git status --short --branch
+  242  git log --all --graph --decorate --oneline --max-count=10 > phase0/d7-git/git-history.txt
+  243  cat phase0/d7-git/git-history.txt
+  244  cat phase0/d7-git/README.md
+  245  git switch review-risk
+  246  cat phase0/d7-git/account.md
+  247  git switch main
+  248  cat phase0/d7-git/account.md
+  249  git status --short --branch
+  250  tail -n 24 phase0/d7-git/README.md
+  251  grep -n "冲突标记" phase0/d7-git/README.md
+  252  cat phase0/d7-git/command-history.txt
+  253  history | tail -n 120 > phase0/d7-git/command-history.txt
